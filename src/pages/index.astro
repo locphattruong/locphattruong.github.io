@@ -18,10 +18,16 @@ const socialLabels: Record<string, string> = { 'at-symbol': 'Email', 'brands/git
     </aside>
     <div class="biography-copy welcome-block prose">
       <Fragment set:html={markdown(profile.body).replace('<h2>', '<h2 id="welcome">')}/>
-      <p id="research">My research interests include conditional generative models in vision (image, video, 3D, etc.), representation learning, human understanding, and their application in fashion technology (e.g., sizing, virtual try-on, recommendation). I am also interested in techniques for making large models more efficient.</p>
+      <p id="research">My research interests include conditional generative models (diffusion, flow model) in vision (image, video, 3D, etc.), human representation, and fashion application (e.g., virtual try-on, fiting/sizing, avatar, recommendation). I am also interested in making large models more efficient.</p>
       <p class="research-invitation">Please reach out for discussion or collaboration 😃</p>
     </div>
   </section>
   <News/>
   <section id="publications" class="content-section" aria-labelledby="publications-heading"><h2 id="publications-heading">Publications</h2><Publications/></section>
+  <section id="service" class="content-section service-section" aria-labelledby="service-heading">
+    <h2 id="service-heading">Academic Service</h2>
+    <ul class="service-list">
+      <li><strong class="service-role">Conference Reviewer</strong><span>CVPR 2027</span></li>
+    </ul>
+  </section>
 </Layout>

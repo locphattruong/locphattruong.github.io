@@ -149,7 +149,7 @@ awards:
       The scholarship for outstanding academic performance in the school year 2017-2018.
 ---
 
-## Welcome to my personal page
+## About Me
 
 I am a PhD candidate at [HuPBA](https://www.cvc.uab.es/research-lines/hupba/), University of Barcelona, Computer Vision Center, co-supervised by [Sergio Escalera](https://sergioescalera.com/#intro), [Sergio Orts Escolano](https://sorts.github.io/sorts/) and [Meysam Madadi](https://scholar.google.com/citations?user=hWMXdg4AAAAJ&hl=en). As part of my PhD research, I am developing commercial Virtual Try-On solutions at **Vitonify**, and collaborating with **Google** on clothed human dynamics modeling.
 
