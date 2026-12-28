@@ -174,7 +174,7 @@ awards:
     awarder: HCMUTE
     summary: |
       The award for the top highest score thesis of all students graduating this year.
-  - title: Study Encouragement Scholarship
+  - title: Academic Excellence Scholarship
     date:
     awarder: HCMUTE
     summary: |
