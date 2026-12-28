@@ -1,0 +1,85 @@
+---
+import { cv, profile, date, markdown } from '../lib/content';
+
+const range = (entry: Record<string, any>) =>
+  `${date(entry.date_start)} – ${entry.date_end ? date(entry.date_end) : 'Present'}`;
+---
+<section id="cv" class="content-section cv-section" aria-labelledby="experience-heading">
+  <div class="section-header">
+    <h2 id="experience-heading">Work Experience</h2>
+    <a class="cv-download" href="/uploads/academic_cv.pdf">Download CV (PDF)</a>
+  </div>
+  <div class="cv-entry-list">
+    {cv.data.work.map((item: Record<string, any>) => (
+      <article class="cv-entry">
+        {item.company_logo && (
+          <div class="cv-logo">
+            {item.company_logo_dark ? (
+              <>
+                <img class="logo-light" src={item.company_logo} alt={item.company_name} loading="lazy"/>
+                <img class="logo-dark" src={item.company_logo_dark} alt={item.company_name} loading="lazy"/>
+              </>
+            ) : (
+              <img src={item.company_logo} alt={item.company_name} loading="lazy"/>
+            )}
+          </div>
+        )}
+        <div class="cv-entry-details">
+          <div class="cv-entry-title">
+            {item.company_url ? <a href={item.company_url}>{item.company_name}</a> : item.company_name}
+            <time class="cv-entry-date"> ({range(item)})</time>
+          </div>
+          <div class="cv-entry-subtitle">{item.position}</div>
+          {item.summary && <div class="cv-entry-summary" set:html={markdown(String(item.summary).trim())}/>}
+        </div>
+      </article>
+    ))}
+  </div>
+</section>
+
+<section id="service" class="content-section cv-section" aria-labelledby="service-heading">
+  <h2 id="service-heading">Academic Service</h2>
+  <ul class="cv-list">
+    <li><strong>Reviewer:</strong> CVPR.</li>
+  </ul>
+</section>
+
+<section id="education" class="content-section cv-section" aria-labelledby="education-heading">
+  <h2 id="education-heading">Education</h2>
+  <div class="cv-entry-list">
+    {cv.data.education.map((item: Record<string, any>) => (
+      <article class="cv-entry">
+        {item.institution_logo && (
+          <div class="cv-logo">
+            {item.institution_logo_dark ? (
+              <>
+                <img class="logo-light" src={item.institution_logo} alt={item.institution} loading="lazy"/>
+                <img class="logo-dark" src={item.institution_logo_dark} alt={item.institution} loading="lazy"/>
+              </>
+            ) : (
+              <img src={item.institution_logo} alt={item.institution} loading="lazy"/>
+            )}
+          </div>
+        )}
+        <div class="cv-entry-details">
+          <div class="cv-entry-title">
+            {item.area} <time class="cv-entry-date">({range(item)})</time>
+          </div>
+          <div class="cv-entry-subtitle">{item.institution}</div>
+          {item.summary && <div class="cv-entry-summary" set:html={markdown(String(item.summary).trim())}/>}
+        </div>
+      </article>
+    ))}
+  </div>
+</section>
+
+<section id="awards" class="content-section cv-section" aria-labelledby="awards-heading">
+  <h2 id="awards-heading">Awards &amp; Achievements</h2>
+  <ul class="cv-list">
+    {profile.data.awards.map((item: Record<string, any>) => (
+      <li>
+        <strong>{item.url ? <a href={item.url}>{item.title}</a> : item.title}</strong>, {item.awarder}{item.date && <span class="cv-date"> ({date(item.date, { year: 'numeric' })})</span>}.
+      </li>
+    ))}
+  </ul>
+</section>

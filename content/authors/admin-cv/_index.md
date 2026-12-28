@@ -43,54 +43,58 @@ profiles:
     url: https://scholar.google.com/citations?user=N3fuK8UAAAAJ
 
 education:
+  - area: PhD Candidate
+    institution: Universitat de Barcelona
+    institution_logo: /images/logos/ub.svg
+    date_start: 2026-02-01
+    date_end:
   - area: MSc Computer Vision
     institution: Universitat Autònoma de Barcelona (UAB), Universitat de Barcelona (UB), Universitat Pompeu Fabra (UPF), Universitat Politècnica de Catalunya (UPC), Universitat Oberta de Catalunya (UOC)
+    institution_logo: /images/logos/uab.png
+    institution_logo_dark: /images/logos/uab-dark.png
     date_start: 2024-09-30
     date_end: 2025-09-16
     summary: |
       Thesis: Virtual Try-Off with Diffusion Model - A Systematic Study Toward State-of-the-Art (Grade: 9.4/10).
   - area: BE Mechatronics Engineering
     institution: Ho Chi Minh City University of Technology and Education (HCMUTE)
+    institution_logo: /images/logos/hcmute.png
+    institution_logo_dark: /images/logos/hcmute-dark.png
     date_start: 2015-09-01
     date_end: 2020-04-16
     summary: |
        Thesis: Image Classification, Neuralnet Explanability and the real-time integration with Mechatronics System (9.2/10).
 
 work:
-  - position: PhD Candidate
-    company_name: Universitat de Barcelona
-    company_url: 'https://web.ub.edu/en/'
-    company_logo: ''
-    date_start: 2026-02-01
-    date_end:
-    summary: 
   - position: Researcher
     company_name: Universitat de Barcelona
     company_url: 'https://web.ub.edu/en/'
-    company_logo: ''
+    company_logo: /images/logos/ub.svg
     date_start: 2025-09-22
     date_end: 2026-01-30
     summary: 
   - position: Research Fellow Intern
     company_name: Computer Vision Center
     company_url: 'https://www.cvc.uab.es/about-us/'
-    company_logo: ''
+    company_logo: /images/logos/cvc.png
     date_start: 2024-11-01
     date_end: 2025-03-17
-    summary: |2-
-      Satelite Image Analysis, Hyperspectral Image Analysis, Single ImageSuper Resolution
+    summary: |
+      Satellite Image Analysis, Hyperspectral Image Analysis, Single Image Super-Resolution
+
+      Supervisor: [Prof. Daniel Ponsa](https://scholar.google.com/citations?user=_5hIvo4AAAAJ&hl=ca)
   - position: Senior Data Scientist
     company_name: Knorex R&D Labs
     company_url: 'https://www.knorex.com/research-and-development'
-    company_logo: ''
+    company_logo: /images/logos/knorex.png
     date_start: 2022-01-13
     date_end: 2024-10-04
     summary: |2-
-      Programmatic Advertising, Ads Ranking, User Response Optimization, Real-time Bidding, Online Learning, Contextual Bandit, Machine Learning, Tabular Deep Learning, Model Calibration, MLOps
+      Scale Programmatic Advertising, User Response Optimization, Real-time Bidding, Online Learning, Contextual Bandit, Machine Learning, Tabular Deep Learning, Model Calibration, MLOps
   - position: Founding AI Engineer
     company_name: SceneSeer
     company_url: ''
-    company_logo: ''
+    company_logo: /images/logos/devpanel.png
     date_start: 2019-12-01
     date_end: 2021-06-30
     summary: |2-

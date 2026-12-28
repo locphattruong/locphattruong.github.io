@@ -3,7 +3,7 @@ import path from 'node:path';
 import { parse as parseYaml } from 'yaml';
 import { marked } from 'marked';
 
-export interface Entry { slug: string; data: Record<string, any>; body: string; image?: string }
+export interface Entry { slug: string; data: Record<string, any>; body: string; image?: string; video?: string }
 export function read(relative: string): Entry {
   const source = path.join(process.cwd(), 'content', relative);
   const match = fs.readFileSync(source, 'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)([\s\S]*)$/);
@@ -11,7 +11,8 @@ export function read(relative: string): Entry {
   const parsed = { data: parseYaml(match[1]), content: match[2] };
   const slug = relative.replace(/\/index\.md$/, '').replace(/\.md$/, '').toLowerCase();
   const image = ['featured.png', 'featured.jpg', 'featured.jpeg', 'featured.webp'].find(name => fs.existsSync(path.join(path.dirname(source), name)));
-  return { slug, data: parsed.data, body: parsed.content, image: image ? `/${slug}/${image.replace(/\.[^.]+$/, '.webp')}` : undefined };
+  const video = ['featured.mp4', 'featured.webm'].find(name => fs.existsSync(path.join(path.dirname(source), name)));
+  return { slug, data: parsed.data, body: parsed.content, image: image ? `/${slug}/${image.replace(/\.[^.]+$/, '.webp')}` : undefined, video: video ? `/${slug}/${video}` : undefined };
 }
 export function collection(folder: string): Entry[] {
   return fs.readdirSync(path.join(process.cwd(), 'content', folder), { withFileTypes: true })

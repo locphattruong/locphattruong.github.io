@@ -19,7 +19,7 @@ const title = entry?.data.title || labels[folder];
   {entry ? <>
     <a class="back-link" href={folder === 'publication' || folder === 'news' ? `/#${folder === 'publication' ? 'publications' : 'news'}` : '/projects/'}>← Back</a>
     <h1>{title}</h1>
-    {entry.data.authors && <p class="article-meta">{entry.data.authors.map((author: string) => author === 'admin' ? 'Phat Truong' : author).join(', ')}</p>}
+    {entry.data.authors && <p class="article-meta">{entry.data.authors.map((author: string, index: number) => `${author === 'admin' ? 'Phat Truong' : author}${entry.data.author_notes?.[index] === 'Equal contribution' ? '*' : ''}`).join(', ')}{entry.data.author_notes?.includes('Equal contribution') ? ' (* equal contribution)' : ''}</p>}
     {folder === 'publication' && <ResourceLinks entry={entry}/>}
     {entry.image && <img class="detail-image" src={entry.image} alt={`Overview of ${title}`} width="1000" height="550"/>}
     {entry.data.abstract && <><h2>Abstract</h2><div class="prose" set:html={markdown(entry.data.abstract)}/></>}

@@ -18,7 +18,7 @@ for (const file of pages) {
 }
 assert.deepEqual(missing, [], 'Broken internal links or missing assets');
 const home = readFileSync(join(output, 'index.html'), 'utf8');
-assert.equal((home.match(/class="publication"/g) || []).length, 3);
+assert.equal((home.match(/class="publication"/g) || []).length, 4);
 assert.ok(home.includes('class="older-news"'));
 assert.ok(home.includes('id="theme-toggle"'));
 assert.ok(!home.includes('Hugo Blox'));
