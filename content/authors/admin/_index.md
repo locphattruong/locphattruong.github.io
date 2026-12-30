@@ -20,7 +20,7 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: PhD Candidate 
+role: PhD Student
 
 # Organizations/Affiliations to show in About widget
 organizations:
@@ -151,6 +151,6 @@ awards:
 
 ## About Me
 
-I am a PhD candidate at [HuPBA](https://www.cvc.uab.es/research-lines/hupba/), University of Barcelona, Computer Vision Center, co-supervised by [Sergio Escalera](https://sergioescalera.com/#intro), [Sergio Orts Escolano](https://sorts.github.io/sorts/) and [Meysam Madadi](https://scholar.google.com/citations?user=hWMXdg4AAAAJ&hl=en). As part of my PhD research, I am developing commercial Virtual Try-On solutions at **Vitonify**, and collaborating with **Google** on image/video generative model.
+I am a PhD student at [HuPBA](https://www.cvc.uab.es/research-lines/hupba/), University of Barcelona, Computer Vision Center, co-supervised by [Sergio Escalera](https://sergioescalera.com/#intro), [Sergio Orts Escolano](https://sorts.github.io/sorts/) and [Meysam Madadi](https://scholar.google.com/citations?user=hWMXdg4AAAAJ&hl=en). As part of my PhD research, I am developing commercial Virtual Try-On solutions at **Vitonify**, and collaborating with **Google** on image/video generative model.
 
 <!-- I hold an [MSc in Computer Vision](https://mcv.uab.cat/) from the Barcelona joint program (UAB, UOC, UPC, UPF, and UB) and a BE in Mechatronics Engineering from HCMUTE, Vietnam. During my master’s studies, I secured a research fellowship at the Computer Vision Center. Before returning to study MSc, I was a Data Scientist working on programmatic advertising and a founding AI Engineer at a US startup on computer vision. -->

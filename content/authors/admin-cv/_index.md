@@ -43,7 +43,7 @@ profiles:
     url: https://scholar.google.com/citations?user=N3fuK8UAAAAJ
 
 education:
-  - area: PhD Candidate
+  - area: PhD Student
     institution: Universitat de Barcelona
     institution_logo: /images/logos/ub.svg
     date_start: 2026-02-01
