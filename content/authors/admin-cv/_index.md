@@ -54,16 +54,16 @@ education:
     institution_logo_dark: /images/logos/uab-dark.png
     date_start: 2024-09-30
     date_end: 2025-09-16
-    summary: |
-      Thesis: Virtual Try-Off with Diffusion Model - A Systematic Study Toward State-of-the-Art (Grade: 9.4/10).
+    # summary: |
+    #   Thesis: Virtual Try-Off with Diffusion Model - A Systematic Study Toward State-of-the-Art (Grade: 9.4/10).
   - area: BE Mechatronics Engineering
     institution: Ho Chi Minh City University of Technology and Education (HCMUTE)
     institution_logo: /images/logos/hcmute.png
     institution_logo_dark: /images/logos/hcmute-dark.png
     date_start: 2015-09-01
     date_end: 2020-04-16
-    summary: |
-       Thesis: Image Classification, Neuralnet Explanability and the real-time integration with Mechatronics System (9.2/10).
+    # summary: |
+    #    Thesis: Image Classification, Neuralnet Explanability and the real-time integration with Mechatronics System (9.2/10).
 
 work:
   - position: Researcher
@@ -84,7 +84,7 @@ work:
 
       Supervisor: [Prof. Daniel Ponsa](https://scholar.google.com/citations?user=_5hIvo4AAAAJ&hl=ca)
   - position: Senior Data Scientist
-    company_name: Knorex R&D Labs
+    company_name: Knorex R&D
     company_url: 'https://www.knorex.com/research-and-development'
     company_logo: /images/logos/knorex.png
     date_start: 2022-01-13

@@ -52,7 +52,7 @@ work:
     summary: |2-
       Satelite Image Analysis, Hyperspectral Image Analysis, Single ImageSuper Resolution
   - position: Senior Data Scientist
-    company_name: Knorex R&D Labs
+    company_name: Knorex R&D
     company_url: 'https://www.knorex.com/research-and-development'
     company_logo: ''
     date_start: 2022-01-13
